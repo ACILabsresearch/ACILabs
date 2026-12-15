@@ -23,7 +23,7 @@ export function EditorialHero() {
     window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
   return (
-    <section className="relative min-h-screen flex items-center">
+    <section className="relative min-h-screen flex items-center pt-28 md:pt-32">
       {/* Three.js Background */}
       {mounted && !prefersReducedMotion && (
         <div className="absolute inset-0 opacity-40">

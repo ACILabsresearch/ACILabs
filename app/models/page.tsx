@@ -134,17 +134,6 @@ const initialProjects: Project[] = [
   },
 ]
 
-const engagements = [
-  {
-    title: 'NeurIPS ML Reproduction / Hugging Face',
-    role: 'Reproducibility & Experimental Evaluation',
-    detail:
-      'Reproducibility-focused machine learning research and diagnostic COG-Bench experimental work across Hugging Face and Modal.',
-    href: 'https://huggingface.co/spaces/SurweeshSP/cog-bench',
-    linkLabel: 'View COG-Bench Space',
-  },
-]
-
 export default function ModelsPage() {
   return (
     <>
@@ -186,52 +175,6 @@ export default function ModelsPage() {
           </div>
 
           <RealtimeProjects initialProjects={initialProjects} />
-        </section>
-
-        {/* Research Engagement & Contributions */}
-        <section className="py-24 px-8 md:px-16 lg:px-24 border-t border-gray-900 bg-gray-950/20">
-          <div className="max-w-[1800px] mx-auto space-y-12">
-            <div className="space-y-3">
-              <div className="text-xs font-mono tracking-widest text-gray-400 uppercase">
-                Verified Participation &amp; Reproducibility
-              </div>
-              <h2 className="text-3xl md:text-4xl font-light tracking-tight text-white">
-                Research Engagement &amp; Contributions
-              </h2>
-            </div>
-
-            <div className="grid grid-cols-1 gap-6 max-w-3xl">
-              {engagements.map((item) => (
-                <div
-                  key={item.title}
-                  className="p-8 border border-gray-900 bg-black space-y-4"
-                >
-                  <div className="text-xs font-mono uppercase tracking-wider text-gray-400">
-                    {item.role}
-                  </div>
-                  <h3 className="text-2xl font-light text-white tracking-tight">
-                    {item.title}
-                  </h3>
-                  <p className="text-sm text-gray-400 font-light leading-relaxed">
-                    {item.detail}
-                  </p>
-                  {item.href && (
-                    <div className="pt-2">
-                      <a
-                        href={item.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-xs font-mono text-white hover:text-black hover:bg-white transition-all border border-gray-700 px-3.5 py-1.5"
-                      >
-                        <span>{item.linkLabel}</span>
-                        <ArrowUpRight className="w-3.5 h-3.5" />
-                      </a>
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-          </div>
         </section>
 
         {/* Ontology & Leadership Cross-Links */}
