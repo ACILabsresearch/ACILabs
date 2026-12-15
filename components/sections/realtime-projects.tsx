@@ -17,6 +17,7 @@ export type Project = {
   methodological_direction?: string
   open_problems?: string
   url?: string
+  huggingface_url?: string
   created_at?: string
 }
 
@@ -25,23 +26,30 @@ interface RealtimeProjectsProps {
 }
 
 export function normalizeCategory(category?: string, id?: string): string {
-  if (id === 'mathtok' || id === 'mathtoken') {
-    return 'Models'
+  if (id === 'mathtok' || id === 'mathtoken' || id === 'flybrain-x') {
+    return 'Active Experiments'
   }
-  if (id === 'math-ethics' || id === 'transformer-tem') {
+  if (id === 'cog-bench') {
+    return 'Completed Experiments'
+  }
+  if (id === 'math-ethics') {
+    return 'Proposed Frameworks'
+  }
+  if (id === 'transformer-tem') {
     return 'Future Perspectives'
   }
   if (category) {
     const lower = category.toLowerCase()
+    if (lower.includes('completed')) return 'Completed Experiments'
+    if (lower.includes('active') || lower.includes('experiment')) return 'Active Experiments'
+    if (lower.includes('proposed') || lower.includes('framework')) return 'Proposed Frameworks'
+    if (lower.includes('foundational')) return 'Foundational Research'
     if (lower.includes('future') || lower.includes('perspective') || lower.includes('process')) {
       return 'Future Perspectives'
     }
-    if (lower.includes('model') || lower.includes('mathtok')) {
-      return 'Models'
-    }
     return category
   }
-  return 'Models'
+  return 'Active Experiments'
 }
 
 export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
@@ -50,7 +58,6 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
   const [expandedProjectId, setExpandedProjectId] = useState<string | null>(null)
 
   useEffect(() => {
-    // Initial fetch to make sure we have the absolute latest from Supabase if configured
     const fetchProjects = async () => {
       const { data, error } = await supabase
         .from('projects')
@@ -66,7 +73,6 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
       fetchProjects()
     }
 
-    // Subscribe to real-time changes
     const channel = supabase
       .channel('projects-channel')
       .on(
@@ -99,8 +105,14 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
     }
   }, [])
 
-  // Categories extracted from projects with standardized order: All -> Models -> Future Perspectives
-  const preferredOrder = ['All', 'Models', 'Future Perspectives']
+  const preferredOrder = [
+    'All',
+    'Foundational Research',
+    'Proposed Frameworks',
+    'Active Experiments',
+    'Completed Experiments',
+    'Future Perspectives',
+  ]
   const projectCategories = Array.from(
     new Set(projects.map((p) => normalizeCategory(p.category, p.id)).filter(Boolean) as string[])
   )
@@ -111,12 +123,13 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
     ...projectCategories.filter((c) => !preferredOrder.includes(c)),
   ]
 
-  const filteredProjects = selectedCategory === 'All'
-    ? projects
-    : projects.filter((p) => normalizeCategory(p.category, p.id) === selectedCategory)
+  const filteredProjects =
+    selectedCategory === 'All'
+      ? projects
+      : projects.filter((p) => normalizeCategory(p.category, p.id) === selectedCategory)
 
   const toggleExpand = (id: string) => {
-    setExpandedProjectId(prev => prev === id ? null : id)
+    setExpandedProjectId((prev) => (prev === id ? null : id))
   }
 
   return (
@@ -126,7 +139,7 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
         <div className="flex flex-wrap items-center gap-3 border-b border-gray-900 pb-8">
           <div className="flex items-center gap-2 text-xs font-mono text-gray-400 mr-2 uppercase">
             <Filter className="w-3.5 h-3.5" />
-            Filter:
+            Classification:
           </div>
           {categories.map((cat) => (
             <button
@@ -151,9 +164,9 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
           const currentCategory = normalizeCategory(area.category, area.id)
           const hasExtendedDetails = Boolean(
             area.research_question ||
-            area.conceptual_motivation ||
-            area.methodological_direction ||
-            area.open_problems
+              area.conceptual_motivation ||
+              area.methodological_direction ||
+              area.open_problems
           )
 
           return (
@@ -201,6 +214,18 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
                     </a>
                   )}
 
+                  {area.huggingface_url && (
+                    <a
+                      href={area.huggingface_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-xs font-mono text-white hover:text-black hover:bg-white transition-all border border-gray-700 px-3.5 py-1.5"
+                    >
+                      <span>Hugging Face</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  )}
+
                   {hasExtendedDetails && (
                     <button
                       onClick={() => toggleExpand(area.id)}
@@ -213,7 +238,7 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
                         </>
                       ) : (
                         <>
-                          Examine Research Framework & Open Problems
+                          Examine Research Framework &amp; Open Problems
                           <ChevronDown className="w-3.5 h-3.5" />
                         </>
                       )}
@@ -291,7 +316,7 @@ export function RealtimeProjects({ initialProjects }: RealtimeProjectsProps) {
 
         {filteredProjects.length === 0 && (
           <div className="text-center text-gray-500 py-32 font-light">
-            No projects found in this domain. To be updated.
+            No investigations found in this category.
           </div>
         )}
       </div>

@@ -4,52 +4,52 @@ import { Footer } from '@/components/layout/footer'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Research — Open Thought Research',
-  description: 'Our research spans artificial intelligence, computational reasoning, scientific discovery, mathematics, cognitive science, and philosophy.',
+  title: 'Research — OpenThought',
+  description: 'Our research spans AI, ML, philosophy, cognitive science, mathematics, and behavioral analysis.',
 }
 
 const researchAreas = [
   {
     id: 'ai',
     number: '01',
-    title: 'Artificial Intelligence',
-    description: 'Advancing machine learning architectures and autonomous systems through rigorous theoretical foundations and practical implementations.',
-    focus: ['Neural Architecture', 'Reinforcement Learning', 'Generative Models'],
+    title: 'AI',
+    description: 'Advancing cognitive-inspired intelligent architectures and structured reasoning systems through rigorous theoretical foundations and practical implementations.',
+    focus: ['Cognitive Architectures', 'Structured Reasoning', 'Safe-Cognitive Systems'],
   },
   {
-    id: 'reasoning',
+    id: 'ml',
     number: '02',
-    title: 'Computational Reasoning',
-    description: 'Formal methods and symbolic systems for logical inference, automated theorem proving, and verified computation.',
-    focus: ['Theorem Proving', 'Logic Programming', 'Formal Verification'],
-  },
-  {
-    id: 'discovery',
-    number: '03',
-    title: 'Scientific Discovery',
-    description: 'AI-accelerated research in physics, chemistry, and biology. Computational methods for molecular dynamics and materials design.',
-    focus: ['Molecular Dynamics', 'Protein Folding', 'Materials Science'],
-  },
-  {
-    id: 'mathematics',
-    number: '04',
-    title: 'Mathematics',
-    description: 'Pure and applied mathematics for AI systems. Category theory, information theory, and topological methods.',
-    focus: ['Category Theory', 'Information Theory', 'Topology'],
-  },
-  {
-    id: 'cognitive',
-    number: '05',
-    title: 'Cognitive Science',
-    description: 'Understanding biological and artificial cognition through computational modeling and neuroscience.',
-    focus: ['Computational Neuroscience', 'Cognitive Architectures', 'Consciousness'],
+    title: 'ML',
+    description: 'Machine learning theory, reinforcement learning, representation learning, and generalization under distributional shifts.',
+    focus: ['Reinforcement Learning', 'Representation Learning', 'Generalization'],
   },
   {
     id: 'philosophy',
-    number: '06',
+    number: '03',
     title: 'Philosophy',
-    description: 'Ethics, epistemology, and philosophy of mind as they relate to artificial intelligence and human cognition.',
-    focus: ['AI Ethics', 'Epistemology', 'Philosophy of Mind'],
+    description: 'Epistemology, ontology, philosophy of mind, and ethical foundations as they relate to cognitive intelligence and computational systems.',
+    focus: ['Ontology', 'Epistemology', 'Philosophy of Mind'],
+  },
+  {
+    id: 'cognitive',
+    number: '04',
+    title: 'Cognitive Science',
+    description: 'Investigating cognitive intelligence—perception, memory, intentionality, and decision-making—through computational modeling and cognitive architectures.',
+    focus: ['Cognitive Intelligence', 'Cognitive Architectures', 'Computational Modeling'],
+  },
+  {
+    id: 'mathematics',
+    number: '05',
+    title: 'Mathematics',
+    description: 'Pure and applied mathematics for intelligent systems—category theory, topology, order theory, and algebraic structures.',
+    focus: ['Category Theory', 'Information Theory', 'Topology'],
+  },
+  {
+    id: 'behavioral',
+    number: '06',
+    title: 'Behavioral Analysis',
+    description: 'Studying adaptive decision-making, behavioural learning dynamics, environmental distribution shifts, and diagnostic agent evaluation.',
+    focus: ['Behavioural Learning', 'Decision Dynamics', 'Diagnostic Benchmarks'],
   },
 ]
 
@@ -72,7 +72,7 @@ export default function ResearchPage() {
               shape our understanding of the world.
             </p>
             <p className="text-base text-gray-400 max-w-3xl font-light leading-relaxed">
-              &ldquo;Open Thought Research investigates ideas at their foundations. We question assumptions,
+              &ldquo;OpenThought investigates ideas at their foundations. We question assumptions,
               explore unfamiliar connections, develop conceptual frameworks, and pursue deeper understanding
               through theoretical inquiry, mathematical reasoning, computational investigation, and
               interdisciplinary research.&rdquo;
@@ -132,21 +132,20 @@ export default function ResearchPage() {
                 Featured Research Framework
               </div>
               <h2 className="text-3xl md:text-4xl font-light text-white tracking-tight">
-                Objective Ontology
+                Ontology
               </h2>
               <p className="text-gray-400 text-base font-light leading-relaxed">
-                An ongoing foundational inquiry into the nature, identity, structure, relationships, and
-                dynamics of objectives. This framework examines questions that may be explored independently of
-                any single discipline, with potential connections to philosophy, mathematics, computation,
-                artificial intelligence, cognitive science, and systems research.
+                An ongoing foundational inquiry across Conceptual Foundations, Cognitive Intelligence,
+                and Reinforcement &amp; Behavioural Learning—examining how knowledge, representations,
+                and objectives shape intelligent behaviour.
               </p>
             </div>
             <div>
               <Link
-                href="/objective-ontology"
+                href="/ontology"
                 className="inline-block px-8 py-4 border border-white/20 hover:border-white text-xs font-mono uppercase tracking-wider text-white transition-colors"
               >
-                Explore the Objective Ontology Framework →
+                Explore Ontology →
               </Link>
             </div>
           </div>

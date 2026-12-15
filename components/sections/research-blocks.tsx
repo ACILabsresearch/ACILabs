@@ -6,33 +6,33 @@ import { motion } from 'framer-motion'
 const researchAreas = [
   {
     id: 'ai',
-    title: 'Artificial Intelligence',
-    description: 'Machine learning architectures, autonomous reasoning, and structured theoretical foundations.',
+    title: 'AI',
+    description: 'Cognitive-inspired intelligent architectures, adaptive reasoning, and structured theoretical foundations.',
   },
   {
-    id: 'reasoning',
-    title: 'Computational Reasoning',
-    description: 'Formal verification, symbolic systems, automated theorem proving, and verified computation.',
-  },
-  {
-    id: 'discovery',
-    title: 'Scientific Discovery',
-    description: 'Hypothesis generation and autonomous exploration in physical, chemical, and biological systems.',
-  },
-  {
-    id: 'mathematics',
-    title: 'Mathematics',
-    description: 'Category theory, topology, and algebraic structures representing mathematical foundations.',
-  },
-  {
-    id: 'cognitive',
-    title: 'Cognitive Science',
-    description: 'Cognitive architectures, computational modeling, and mental representations.',
+    id: 'ml',
+    title: 'ML',
+    description: 'Mathematical learning theory, reinforcement learning, representation learning, and generalization.',
   },
   {
     id: 'philosophy',
     title: 'Philosophy',
-    description: 'Epistemology, philosophy of mind, ethics, and foundational conceptual inquiries.',
+    description: 'Epistemology, ontology, philosophy of mind, ethics, and foundational conceptual inquiries.',
+  },
+  {
+    id: 'cognitive',
+    title: 'Cognitive Science',
+    description: 'Cognitive architectures, computational modeling, perception, memory, and mental representations.',
+  },
+  {
+    id: 'mathematics',
+    title: 'Mathematics',
+    description: 'Category theory, topology, order theory, and algebraic structures representing formal foundations.',
+  },
+  {
+    id: 'behavioral',
+    title: 'Behavioral Analysis',
+    description: 'Adaptive decision-making, behavioural learning dynamics, environmental shifts, and agent evaluation.',
   },
 ]
 

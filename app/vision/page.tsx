@@ -3,9 +3,33 @@ import { Navigation } from '@/components/layout/navigation'
 import { Footer } from '@/components/layout/footer'
 
 export const metadata: Metadata = {
-  title: 'Vision — Open Thought Research',
-  description: 'Our vision for the future of intelligence, knowledge, and open research.',
+  title: 'Vision — OpenThought',
+  description:
+    'OpenThought vision across AI Philosophy, Ontology, Cognitive Science, and Behavioral Reinforcement Learning.',
 }
+
+const visionPillars = [
+  {
+    title: 'AI Philosophy',
+    description:
+      'Examining epistemology, intentionality, and what distinguishes structured understanding and grounded meaning from surface pattern matching.',
+  },
+  {
+    title: 'Ontology',
+    description:
+      'Investigating how entities, relationships, knowledge, and objectives are structured and preserved across intelligent systems.',
+  },
+  {
+    title: 'Cognitive Science',
+    description:
+      'Studying human and biological cognition—perception, memory, attention, and cognitive architectures—to ground computational intelligence.',
+  },
+  {
+    title: 'Behavioral Reinforcement',
+    description:
+      'Developing mathematical foundations for adaptive decision-making, connectome-constrained learning, and behavioural retention under distribution shifts.',
+  },
+]
 
 export default function VisionPage() {
   return (
@@ -38,67 +62,44 @@ export default function VisionPage() {
               </div>
               <div className="lg:col-span-8 space-y-12">
                 <p className="text-2xl md:text-3xl font-light leading-relaxed text-gray-300">
-                  We envision a future where artificial intelligence amplifies
-                  human potential rather than replacing it—where machines and
-                  minds collaborate to solve humanity&apos;s most pressing challenges.
+                  OpenThought envisions a rigorous synthesis of AI Philosophy, Ontology, Cognitive
+                  Science, and Behavioral Reinforcement Learning—where cognitive intelligence is
+                  understood at its foundations rather than merely scaled.
                 </p>
                 <p className="text-lg font-light leading-relaxed text-gray-400">
-                  Intelligence should be understood, not merely engineered.
-                  By pursuing fundamental research across multiple disciplines,
-                  we aim to reveal the principles that govern thought, reasoning,
-                  representations, and the ontology of objectives itself.
+                  By connecting philosophical inquiry, ontological structure, cognitive architectures,
+                  and mathematical learning dynamics, we aim to understand how systems represent
+                  knowledge, form objectives, and adapt responsibly.
                 </p>
                 <p className="text-base font-light text-gray-400 leading-relaxed border-l border-gray-800 pl-6 italic">
-                  &ldquo;Before intelligence can optimize an objective, we must understand what an objective is.
-                  True progress demands that we investigate the structures, dependencies, constraints,
-                  and moral boundaries that define purposeful behavior.&rdquo;
+                  &ldquo;Before a system can adapt or optimize an objective, we must understand what
+                  representation, cognition, and purposeful behaviour mean.&rdquo;
                 </p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Principles */}
+        {/* Core Domains */}
         <section className="py-32 px-8 md:px-16 lg:px-24 border-t border-gray-900">
           <div className="max-w-[1400px] mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
               <div className="lg:col-span-4">
                 <div className="text-xs tracking-wider text-gray-400 uppercase sticky top-32">
-                  Principles
+                  Focus Dimensions
                 </div>
               </div>
-              <div className="lg:col-span-8 space-y-16">
-                <div className="space-y-4">
-                  <h3 className="text-3xl font-light tracking-tight">Open</h3>
-                  <p className="text-sm font-light text-gray-500 leading-relaxed max-w-xl">
-                    Research should be accessible. Code should be shared.
-                    Knowledge should flow freely across institutional boundaries.
-                  </p>
-                </div>
-
-                <div className="space-y-4">
-                  <h3 className="text-3xl font-light tracking-tight">Rigorous</h3>
-                  <p className="text-sm font-light text-gray-500 leading-relaxed max-w-xl">
-                    We pursue truth through systematic inquiry, mathematical
-                    foundations, and empirical validation.
-                  </p>
-                </div>
-
-                <div className="space-y-4">
-                  <h3 className="text-3xl font-light tracking-tight">Ethical</h3>
-                  <p className="text-sm font-light text-gray-500 leading-relaxed max-w-xl">
-                    Advanced AI must be developed responsibly, with consideration
-                    for societal impact and human values.
-                  </p>
-                </div>
-
-                <div className="space-y-4">
-                  <h3 className="text-3xl font-light tracking-tight">Long-Term</h3>
-                  <p className="text-sm font-light text-gray-500 leading-relaxed max-w-xl">
-                    We focus on fundamental questions that may take decades to
-                    answer but reshape our understanding of intelligence.
-                  </p>
-                </div>
+              <div className="lg:col-span-8 space-y-14">
+                {visionPillars.map((pillar) => (
+                  <div key={pillar.title} className="space-y-3 border-l border-gray-800 pl-8">
+                    <h3 className="text-2xl md:text-3xl font-light tracking-tight text-white">
+                      {pillar.title}
+                    </h3>
+                    <p className="text-sm md:text-base font-light text-gray-400 leading-relaxed max-w-2xl">
+                      {pillar.description}
+                    </p>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -115,7 +116,9 @@ export default function VisionPage() {
               </div>
               <div className="lg:col-span-8">
                 <p className="text-xl font-light leading-relaxed text-gray-400">
-                  As intelligence evolves beyond our own boundaries, we face a deeper question: how do we ensure that what we create remains truthful, responsible, and aligned with the values that define what it means to be human?
+                  As cognitive and behavioural learning systems grow more capable, our commitment
+                  remains clear: grounding computational intelligence in philosophical rigor,
+                  ontological clarity, human cognition, and responsible behaviour.
                 </p>
               </div>
             </div>

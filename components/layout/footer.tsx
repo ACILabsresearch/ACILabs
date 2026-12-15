@@ -3,7 +3,7 @@ import { Github } from 'lucide-react'
 
 const footerLinks = [
   { name: 'Research', href: '/research' },
-  { name: 'Objective Ontology', href: '/objective-ontology' },
+  { name: 'Ontology', href: '/ontology' },
   { name: 'Models', href: '/models' },
   { name: 'Vision', href: '/vision' },
   { name: 'About', href: '/about' },
@@ -19,9 +19,14 @@ export function Footer() {
             <div className="w-8 h-8 border border-white/30 rounded-full flex items-center justify-center transition-all group-hover:border-white">
               <div className="w-2 h-2 bg-white rounded-full" />
             </div>
-            <span className="text-sm font-light tracking-wider text-white">
-              Open Thought Research
-            </span>
+            <div>
+              <span className="text-sm font-light tracking-wider text-white block">
+                OpenThought
+              </span>
+              <span className="text-[11px] font-light text-gray-500 tracking-wide block">
+                Foundation of Thoughts to Frontiers of Intelligence.
+              </span>
+            </div>
           </Link>
 
           {/* Links */}
@@ -52,7 +57,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-gray-900 text-center">
           <p className="text-xs font-light text-gray-500 tracking-wider">
-            © {new Date().getFullYear()} Open Thought Research. Founded 2026.
+            © {new Date().getFullYear()} OpenThought. Founded 2026.
           </p>
         </div>
       </div>

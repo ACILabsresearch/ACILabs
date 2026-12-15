@@ -1,7 +1,7 @@
 {
-  "name": "Open Thought Research",
-  "short_name": "Open Thought Research",
-  "description": "Building the Future of Thought - An independent AI research institute",
+  "name": "OpenThought",
+  "short_name": "OpenThought",
+  "description": "Foundation of Thoughts to Frontiers of Intelligence.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",

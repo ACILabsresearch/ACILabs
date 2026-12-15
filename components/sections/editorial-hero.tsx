@@ -33,25 +33,23 @@ export function EditorialHero() {
 
       {/* Grid Container */}
       <div className="relative z-10 w-full max-w-[1800px] mx-auto px-8 md:px-16 lg:px-24">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-32 items-center min-h-[80vh]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-16 items-center min-h-[80vh]">
           
           {/* Left: Typography - Static */}
-          <div className="space-y-8">
-            <h1 className="text-[4rem] md:text-[6rem] lg:text-[8rem] leading-[0.9] tracking-tight font-light">
+          <div className="lg:col-span-7 space-y-8">
+            <h1 className="text-[4.5rem] sm:text-[6rem] md:text-[7.5rem] lg:text-[8.5rem] xl:text-[10rem] leading-[0.88] tracking-tight font-light">
               Open
               <br />
               Thought
-              <br />
-              Research
             </h1>
             
-            <div className="space-y-4 max-w-lg">
-              <p className="text-lg md:text-xl text-gray-300 font-light tracking-wide">
-                Exploring the Boundaries of Knowledge
+            <div className="space-y-5 max-w-2xl">
+              <p className="inline-block italic text-lg md:text-2xl text-white font-normal tracking-wide bg-white/[0.08] border-l-2 border-white px-4 py-2">
+                Foundation of Thoughts to Frontiers of Intelligence.
               </p>
-              <p className="text-sm text-gray-400 font-light leading-relaxed">
-                Investigating fundamental questions, underlying structures, and unexplored possibilities
-                across theoretical, computational, and interdisciplinary domains.
+              <p className="text-sm text-gray-400 font-light leading-relaxed max-w-lg">
+                Investigating cognitive intelligence, fundamental questions, underlying structures, and
+                unexplored possibilities across theoretical, computational, and interdisciplinary domains.
               </p>
             </div>
             
@@ -75,11 +73,11 @@ export function EditorialHero() {
           </div>
 
           {/* Right: Logo - Hidden on small screens, scales dynamically */}
-          <div className="hidden lg:flex items-center justify-center lg:justify-end">
+          <div className="hidden lg:col-span-5 lg:flex items-center justify-center lg:justify-end">
             <div className="relative w-full max-w-[300px] xl:max-w-[400px] 2xl:max-w-[500px] aspect-square">
               <Image
                 src="/assets/logo/logo.png"
-                alt="Open Thought Research"
+                alt="OpenThought"
                 fill
                 className="object-contain"
                 priority

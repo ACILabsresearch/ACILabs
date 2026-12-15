@@ -4,8 +4,8 @@ import { Footer } from '@/components/layout/footer'
 import { Github, Linkedin } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'About — Open Thought Research',
-  description: 'An independent AI research individual collections, dedicated to advancing intelligence through rigorous science and open collaboration.',
+  title: 'About — OpenThought',
+  description: 'OpenThought is an independent research initiative dedicated to advancing cognitive intelligence through rigorous science and open collaboration.',
 }
 
 export default function AboutPage() {
@@ -19,7 +19,7 @@ export default function AboutPage() {
             <h1 className="text-[4rem] md:text-[6rem] lg:text-[8rem] leading-[0.9] font-light tracking-tight mb-16">
               About
             </h1>
-            
+
             <div className="space-y-24">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 <div className="lg:col-span-3">
@@ -27,31 +27,47 @@ export default function AboutPage() {
                     Lead
                   </div>
                 </div>
-                <div className="lg:col-span-9">
-                  <div className="flex items-center gap-4 flex-wrap">
-                    <span className="text-2xl md:text-3xl font-light leading-relaxed text-gray-200">
-                      SURWEESH SP
-                    </span>
-                    <div className="flex items-center gap-3">
-                      <a
-                        href="https://www.linkedin.com/in/surweesh-sprabakaran-212257287/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="SURWEESH SP on LinkedIn"
-                        className="text-gray-400 hover:text-white transition-colors p-1 hover:bg-gray-900 rounded"
+                <div className="lg:col-span-9 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                  <div className="text-2xl md:text-3xl font-light tracking-tight text-white">
+                    SURWEESH SP
+                  </div>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <a
+                      href="https://www.linkedin.com/in/surweesh-sprabakaran-212257287/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="SURWEESH SP on LinkedIn"
+                      className="inline-flex items-center gap-2 px-4 py-2 border border-gray-800 text-xs font-mono text-gray-300 hover:text-white hover:border-white transition-colors"
+                    >
+                      <Linkedin className="w-4 h-4" />
+                      <span>LinkedIn</span>
+                    </a>
+                    <a
+                      href="https://github.com/SurweeshSP"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="SURWEESH SP on GitHub"
+                      className="inline-flex items-center gap-2 px-4 py-2 border border-gray-800 text-xs font-mono text-gray-300 hover:text-white hover:border-white transition-colors"
+                    >
+                      <Github className="w-4 h-4" />
+                      <span>GitHub</span>
+                    </a>
+                    <a
+                      href="https://huggingface.co/SurweeshSP"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="SURWEESH SP on Hugging Face"
+                      className="inline-flex items-center gap-2 px-4 py-2 border border-gray-800 text-xs font-mono text-gray-300 hover:text-white hover:border-white transition-colors"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        className="w-4 h-4 fill-current"
+                        aria-hidden="true"
                       >
-                        <Linkedin className="w-5 h-5 md:w-6 md:h-6" />
-                      </a>
-                      <a
-                        href="https://www.github.com/SurweeshSP"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="SURWEESH SP on GitHub"
-                        className="text-gray-400 hover:text-white transition-colors p-1 hover:bg-gray-900 rounded"
-                      >
-                        <Github className="w-5 h-5 md:w-6 md:h-6" />
-                      </a>
-                    </div>
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-3.5 7a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm7 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm.25 6.25c-.85 1.35-2.25 2.1-3.75 2.1s-2.9-.75-3.75-2.1a.75.75 0 1 1 1.27-.8c.58.92 1.48 1.4 2.48 1.4s1.9-.48 2.48-1.4a.75.75 0 1 1 1.27.8z" />
+                      </svg>
+                      <span>Hugging Face</span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -64,7 +80,7 @@ export default function AboutPage() {
                 </div>
                 <div className="lg:col-span-9">
                   <p className="text-2xl md:text-3xl font-light leading-relaxed text-gray-300">
-                    We are an independent, research-first organization developing foundational ideas,
+                    We are an independent open-source, research  first organization developing foundational ideas,
                     formal frameworks, theoretical models, and computational investigations.
                     Our core intellectual pursuit centers on investigating fundamental questions,
                     exploring ideas, and understanding the foundations of complex phenomena.
@@ -81,17 +97,17 @@ export default function AboutPage() {
                 </div>
                 <div className="lg:col-span-9 space-y-8">
                   <p className="text-lg font-light leading-relaxed text-gray-400">
-                    To advance human knowledge through fundamental research that explores the nature
-                    of thought, reasoning, and complex systems—bridging conceptual inquiry with
-                    mathematical formalization and rigorous computation.
+                    To advance human knowledge through fundamental research that explores cognitive
+                    intelligence, the nature of thought, reasoning, and complex systems—bridging
+                    conceptual inquiry with mathematical formalization and rigorous computation.
                   </p>
-                  
+
                   {/* Three Levels of Institutional Inquiry */}
                   <div className="border border-gray-900 bg-gray-950/60 p-8 space-y-6">
                     <div className="text-xs font-mono uppercase text-gray-400 tracking-wider">
                       The Three Levels of Our Inquiry
                     </div>
-                    
+
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
                       <div className="space-y-2">
                         <span className="text-xs font-mono text-white">01 / Foundational Inquiry</span>
@@ -176,7 +192,7 @@ export default function AboutPage() {
                 </div>
                 <div className="lg:col-span-9">
                   <p className="text-lg font-light leading-relaxed text-gray-400">
-                    Founded in 2026 by researchers who recognized that understanding thought, intelligence,
+                    Founded in 2026 by foundation thinkers who recognized that understanding thought, intelligence,
                     and complex systems requires investigating foundational conceptual frameworks—grounded in
                     philosophical rigor, formal mathematics, open collaboration, and ethical responsibility.
                   </p>

@@ -3,11 +3,10 @@
 import { motion } from 'framer-motion'
 
 const timelineEvents = [
-  { year: '2026', event: 'Founded' },
-  { year: '2026', event: 'Pre-Research' },
-  { year: '2030', event: 'Global Network' },
-  { year: '2035', event: 'Research Launch' },
-  { year: '2040', event: '!!!' },
+  { year: 'Pre-2026', event: 'Foundation & Pre-Research' },
+  { year: '2027', event: 'Model Release & Ideation' },
+  { year: 'Public', event: 'Open Release & Community' },
+  { year: 'Future', event: 'Continued Inquiry' },
 ]
 
 export function MinimalTimeline() {

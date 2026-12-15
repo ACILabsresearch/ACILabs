@@ -9,7 +9,7 @@ import { Menu, X } from 'lucide-react'
 
 const navigation = [
   { name: 'Research', href: '/research' },
-  { name: 'Objective Ontology', href: '/objective-ontology' },
+  { name: 'Ontology', href: '/ontology' },
   { name: 'Models', href: '/models' },
   { name: 'About', href: '/about' },
   { name: 'Vision', href: '/vision' },
@@ -37,16 +37,19 @@ export function Navigation() {
     >
       <nav className="mx-auto flex max-w-[1800px] items-center justify-between p-6 lg:px-24" aria-label="Global">
         {/* Logo - Responsive sizing */}
-        <Link href="/" className="flex items-center group">
+        <Link href="/" className="flex items-center gap-3 group">
           <div className="relative w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8">
             <Image
               src="/assets/logo/logo.png"
-              alt="Open Thought Research"
+              alt="OpenThought"
               fill
               className="object-contain transition-opacity group-hover:opacity-80"
               sizes="(max-width: 640px) 24px, (max-width: 768px) 28px, 32px"
             />
           </div>
+          <span className="text-sm md:text-base font-light tracking-wider text-white group-hover:opacity-80 transition-opacity">
+            OpenThought
+          </span>
         </Link>
 
         {/* Desktop Navigation */}

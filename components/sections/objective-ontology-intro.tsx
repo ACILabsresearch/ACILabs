@@ -10,7 +10,7 @@ export function FoundationsOfResearch() {
         <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-gray-400 uppercase">
           <span>Foundations of Research</span>
           <span>/</span>
-          <span>Open Thought Research</span>
+          <span>OpenThought</span>
         </div>
 
         {/* Hero Title & Lead Inquiry */}
@@ -19,13 +19,8 @@ export function FoundationsOfResearch() {
             Research
           </h2>
 
-          <p className="text-xl md:text-2xl lg:text-3xl text-gray-200 font-light leading-relaxed">
-            An inquiry into the fundamental questions, underlying structures, and unexplored possibilities that
-            shape our understanding of the world.
-          </p>
-
           <p className="text-base md:text-lg text-gray-400 font-light leading-relaxed max-w-4xl pt-2">
-            &ldquo;Open Thought Research investigates ideas at their foundations. We question assumptions,
+            &ldquo;OpenThought investigates ideas at their foundations. We question assumptions,
             explore unfamiliar connections, develop conceptual frameworks, and pursue deeper understanding
             through theoretical inquiry, mathematical reasoning, computational investigation, and
             interdisciplinary research.&rdquo;
@@ -59,22 +54,21 @@ export function FoundationsOfResearch() {
                 Featured Research Framework
               </span>
               <h3 className="text-2xl font-light text-white tracking-tight">
-                Objective Ontology
+                Ontology
               </h3>
               <p className="text-sm md:text-base text-gray-400 font-light leading-relaxed">
-                &ldquo;An ongoing foundational inquiry into the nature, identity, structure, relationships, and
-                dynamics of objectives. This framework examines questions that may be explored independently of
-                any single discipline, with potential connections to philosophy, mathematics, computation,
-                artificial intelligence, cognitive science, and systems research.&rdquo;
+                &ldquo;An ongoing foundational inquiry across Conceptual Foundations, Cognitive Intelligence,
+                and Reinforcement &amp; Behavioural Learning—examining how knowledge, representations,
+                objectives, and adaptive decisions are structured.&rdquo;
               </p>
             </div>
 
             <div className="pt-4 border-t border-gray-900/60">
               <Link
-                href="/objective-ontology"
+                href="/ontology"
                 className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-white border-b border-white pb-1 hover:text-gray-300 hover:border-gray-300 transition-colors"
               >
-                Explore the Objective Ontology Framework →
+                Explore Ontology →
               </Link>
             </div>
           </div>

@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/objective-ontology`,
+      url: `${baseUrl}/ontology`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.9,
