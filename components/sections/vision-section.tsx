@@ -4,10 +4,10 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const visionSlides = [
-  { line1: 'A World Where', line2: 'Knowledge Is Shared', line3: 'And The Future', line4: 'Is Open' },
-  { line1: 'Research That', line2: 'Advances Humanity', line3: 'Through Open', line4: 'Collaboration' },
-  { line1: 'Intelligence', line2: 'Built On Principles', line3: 'Of Transparency', line4: 'And Trust' },
-  { line1: 'The Future', line2: 'Of Thought Itself', line3: 'Explored Together', line4: 'Openly' },
+  { line1: 'Artificial', line2: 'Cognitive', line3: 'Intelligence', line4: 'Laboratory' },
+  { line1: 'A World Where', line2: 'Knowledge Is Shared', line3: 'And Research', line4: 'Is Open' },
+  { line1: 'Intelligence', line2: 'Rooted In', line3: 'Cognition,', line4: 'Philosophy & Math' },
+  { line1: 'Interpretable,', line2: 'Responsible,', line3: 'Cognitively Informed', line4: 'Systems' },
 ]
 
 export function VisionSection() {
@@ -75,9 +75,8 @@ export function VisionSection() {
             viewport={{ once: true }}
             className="text-lg md:text-xl text-gray-400 max-w-2xl font-light leading-relaxed"
           >
-            We advance intelligence through rigorous research, 
-            open collaboration, and a commitment to understanding 
-            the fundamental nature of thought itself.
+            ACI Labs investigates how intelligence emerges through cognition, objectives,
+            reasoning, adaptive systems, and computational structures.
           </motion.p>
         </div>
       </div>

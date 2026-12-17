@@ -5,9 +5,9 @@ import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Ontology — OpenThought',
+  title: 'Ontology — ACI Labs',
   description:
-    'OpenThought Ontology: connecting Conceptual Foundations, Cognitive Intelligence, and Reinforcement & Behavioural Learning.',
+    'ACI Labs Ontology: connecting Conceptual Foundations, Cognitive Intelligence, and Reinforcement & Behavioural Learning.',
 }
 
 const ontologyPillars = [
@@ -69,7 +69,7 @@ export default function OntologyPage() {
             <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-gray-400 uppercase">
               <span>Foundational Architecture</span>
               <span>/</span>
-              <span>OpenThought</span>
+              <span>ACI Labs</span>
             </div>
             <h1 className="text-[3.5rem] md:text-[5.5rem] lg:text-[7rem] leading-[0.92] font-light tracking-tight">
               Ontology

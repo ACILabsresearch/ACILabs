@@ -4,31 +4,31 @@ import { Footer } from '@/components/layout/footer'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Research — OpenThought',
-  description: 'Our research spans AI, ML, philosophy, cognitive science, mathematics, and behavioral analysis.',
+  title: 'Research — ACI Labs',
+  description: 'ACI Labs research spans Artificial Cognitive Intelligence, Adaptive Learning & ML, Philosophy of Intelligence, Cognitive Science, Objective Ontology & Mathematics, and AI Safety & Behavioral Analysis.',
 }
 
 const researchAreas = [
   {
-    id: 'ai',
+    id: 'aci',
     number: '01',
-    title: 'AI',
-    description: 'Advancing cognitive-inspired intelligent architectures and structured reasoning systems through rigorous theoretical foundations and practical implementations.',
-    focus: ['Cognitive Architectures', 'Structured Reasoning', 'Safe-Cognitive Systems'],
+    title: 'Artificial Cognitive Intelligence',
+    description: 'Advancing cognitive computing, cognitive architectures, and structured reasoning systems through rigorous theoretical foundations and practical implementations.',
+    focus: ['Cognitive Architectures', 'Structured Reasoning', 'Cognitive Computing'],
   },
   {
     id: 'ml',
     number: '02',
-    title: 'ML',
-    description: 'Machine learning theory, reinforcement learning, representation learning, and generalization under distributional shifts.',
-    focus: ['Reinforcement Learning', 'Representation Learning', 'Generalization'],
+    title: 'Adaptive Learning & ML',
+    description: 'Mathematical learning theory, reinforcement learning, agentic systems, representation learning, and generalization under distributional shifts.',
+    focus: ['Reinforcement Learning', 'Agentic Systems', 'Generalization'],
   },
   {
     id: 'philosophy',
     number: '03',
-    title: 'Philosophy',
-    description: 'Epistemology, ontology, philosophy of mind, and ethical foundations as they relate to cognitive intelligence and computational systems.',
-    focus: ['Ontology', 'Epistemology', 'Philosophy of Mind'],
+    title: 'Philosophy of Intelligence',
+    description: 'Epistemology, ontology, philosophy of mind, human-AI interaction, and ethical objective design for cognitive computational systems.',
+    focus: ['Ontology', 'Epistemology', 'Human-AI Interaction'],
   },
   {
     id: 'cognitive',
@@ -40,16 +40,16 @@ const researchAreas = [
   {
     id: 'mathematics',
     number: '05',
-    title: 'Mathematics',
+    title: 'Objective Ontology & Mathematics',
     description: 'Pure and applied mathematics for intelligent systems—category theory, topology, order theory, and algebraic structures.',
     focus: ['Category Theory', 'Information Theory', 'Topology'],
   },
   {
     id: 'behavioral',
     number: '06',
-    title: 'Behavioral Analysis',
-    description: 'Studying adaptive decision-making, behavioural learning dynamics, environmental distribution shifts, and diagnostic agent evaluation.',
-    focus: ['Behavioural Learning', 'Decision Dynamics', 'Diagnostic Benchmarks'],
+    title: 'AI Safety & Behavioral Analysis',
+    description: 'Studying ethical objective design, alignment invariants, adaptive decision-making, behavioural learning dynamics, and diagnostic agent evaluation.',
+    focus: ['AI Safety & Alignment', 'Behavioural Learning', 'Diagnostic Benchmarks'],
   },
 ]
 
@@ -72,10 +72,10 @@ export default function ResearchPage() {
               shape our understanding of the world.
             </p>
             <p className="text-base text-gray-400 max-w-3xl font-light leading-relaxed">
-              &ldquo;OpenThought investigates ideas at their foundations. We question assumptions,
-              explore unfamiliar connections, develop conceptual frameworks, and pursue deeper understanding
-              through theoretical inquiry, mathematical reasoning, computational investigation, and
-              interdisciplinary research.&rdquo;
+              &ldquo;ACI Labs (Artificial Cognitive Intelligence Laboratory) investigates ideas at
+              their foundations. We question assumptions, explore unfamiliar connections, develop
+              conceptual frameworks, and pursue deeper understanding through theoretical inquiry,
+              mathematical reasoning, computational investigation, and interdisciplinary research.&rdquo;
             </p>
           </div>
         </section>

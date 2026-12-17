@@ -5,34 +5,34 @@ import { motion } from 'framer-motion'
 
 const researchAreas = [
   {
-    id: 'ai',
-    title: 'AI',
-    description: 'Cognitive-inspired intelligent architectures, adaptive reasoning, and structured theoretical foundations.',
+    id: 'aci',
+    title: 'Artificial Cognitive Intelligence',
+    description: 'Cognitive architectures, computational intelligence, and cognitively informed reasoning systems.',
   },
   {
     id: 'ml',
-    title: 'ML',
-    description: 'Mathematical learning theory, reinforcement learning, representation learning, and generalization.',
+    title: 'Adaptive Learning & ML',
+    description: 'Mathematical learning theory, reinforcement learning, agentic systems, and generalization.',
   },
   {
     id: 'philosophy',
-    title: 'Philosophy',
-    description: 'Epistemology, ontology, philosophy of mind, ethics, and foundational conceptual inquiries.',
+    title: 'Philosophy of Intelligence',
+    description: 'Epistemology, philosophy of mind, human-AI interaction, and foundational conceptual inquiries.',
   },
   {
     id: 'cognitive',
     title: 'Cognitive Science',
-    description: 'Cognitive architectures, computational modeling, perception, memory, and mental representations.',
+    description: 'Biological cognition, perception, memory, representation, and cognitive modeling.',
   },
   {
     id: 'mathematics',
-    title: 'Mathematics',
-    description: 'Category theory, topology, order theory, and algebraic structures representing formal foundations.',
+    title: 'Objective Ontology & Mathematics',
+    description: 'Category theory, topology, order theory, and mathematical foundations of objectives.',
   },
   {
     id: 'behavioral',
-    title: 'Behavioral Analysis',
-    description: 'Adaptive decision-making, behavioural learning dynamics, environmental shifts, and agent evaluation.',
+    title: 'AI Safety & Behavioral Analysis',
+    description: 'Ethical objective design, alignment invariants, behavioural dynamics, and distribution shifts.',
   },
 ]
 

@@ -21,10 +21,10 @@ export function Footer() {
             </div>
             <div>
               <span className="text-sm font-light tracking-wider text-white block">
-                OpenThought
+                ACI Labs
               </span>
               <span className="text-[11px] font-light text-gray-500 tracking-wide block">
-                Foundation of Thoughts to Frontiers of Intelligence.
+                Artificial Cognitive Intelligence Laboratory
               </span>
             </div>
           </Link>
@@ -57,7 +57,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-gray-900 text-center">
           <p className="text-xs font-light text-gray-500 tracking-wider">
-            © {new Date().getFullYear()} OpenThought. Founded 2026.
+            © {new Date().getFullYear()} ACI Labs — Artificial Cognitive Intelligence Laboratory. Founded 2026.
           </p>
         </div>
       </div>

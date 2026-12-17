@@ -4,8 +4,9 @@ import { Footer } from '@/components/layout/footer'
 import { Github, Linkedin } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'About — OpenThought',
-  description: 'OpenThought is an independent research initiative dedicated to advancing cognitive intelligence through rigorous science and open collaboration.',
+  title: 'About — ACI Labs',
+  description:
+    'ACI Labs (Artificial Cognitive Intelligence Laboratory) is an independent research initiative exploring the foundations, architectures and mathematical principles of Artificial Cognitive Intelligence.',
 }
 
 export default function AboutPage() {
@@ -24,7 +25,7 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 <div className="lg:col-span-3">
                   <div className="text-xs tracking-wider text-gray-400 uppercase sticky top-32">
-                    Lead
+                    Curator
                   </div>
                 </div>
                 <div className="lg:col-span-9 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
@@ -78,12 +79,17 @@ export default function AboutPage() {
                     Introduction
                   </div>
                 </div>
-                <div className="lg:col-span-9">
-                  <p className="text-2xl md:text-3xl font-light leading-relaxed text-gray-300">
-                    We are an independent open-source, research  first organization developing foundational ideas,
-                    formal frameworks, theoretical models, and computational investigations.
-                    Our core intellectual pursuit centers on investigating fundamental questions,
-                    exploring ideas, and understanding the foundations of complex phenomena.
+                <div className="lg:col-span-9 space-y-6">
+                  <p className="text-2xl md:text-3xl font-light leading-relaxed text-gray-200">
+                    ACI Labs (Artificial Cognitive Intelligence Laboratory) is an independent research
+                    initiative exploring the foundations, architectures and mathematical principles of
+                    Artificial Cognitive Intelligence.
+                  </p>
+                  <p className="text-base md:text-lg font-light leading-relaxed text-gray-400">
+                    Its research investigates how intelligence emerges through cognition, objectives,
+                    reasoning, adaptive systems and computational structures, with an emphasis on
+                    developing more interpretable, responsible and cognitively informed approaches to
+                    artificial intelligence.
                   </p>
                 </div>
               </div>
@@ -192,9 +198,12 @@ export default function AboutPage() {
                 </div>
                 <div className="lg:col-span-9">
                   <p className="text-lg font-light leading-relaxed text-gray-400">
-                    Founded in 2026 by foundation thinkers who recognized that understanding thought, intelligence,
-                    and complex systems requires investigating foundational conceptual frameworks—grounded in
-                    philosophical rigor, formal mathematics, open collaboration, and ethical responsibility.
+                    Founded in 2026 as OpenThoughtResearch by foundation thinkers who recognized that
+                    understanding thought, intelligence, and complex systems requires investigating
+                    foundational conceptual frameworks—grounded in philosophical rigor, formal
+                    mathematics, open collaboration, and ethical responsibility. Evolved into{' '}
+                    <span className="text-white">ACI Labs (Artificial Cognitive Intelligence Laboratory)</span>{' '}
+                    to reflect the view into AI Philosophy and Cognitive Science.
                   </p>
                 </div>
               </div>

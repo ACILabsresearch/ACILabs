@@ -38,18 +38,19 @@ export function EditorialHero() {
           {/* Left: Typography - Static */}
           <div className="lg:col-span-7 space-y-8">
             <h1 className="text-[4.5rem] sm:text-[6rem] md:text-[7.5rem] lg:text-[8.5rem] xl:text-[10rem] leading-[0.88] tracking-tight font-light">
-              Open
+              ACI
               <br />
-              Thought
+              Labs
             </h1>
             
             <div className="space-y-5 max-w-2xl">
               <p className="inline-block italic text-lg md:text-2xl text-white font-normal tracking-wide bg-white/[0.08] border-l-2 border-white px-4 py-2">
-                Foundation of Thoughts to Frontiers of Intelligence.
+                Artificial Cognitive Intelligence Laboratory
               </p>
-              <p className="text-sm text-gray-400 font-light leading-relaxed max-w-lg">
-                Investigating cognitive intelligence, fundamental questions, underlying structures, and
-                unexplored possibilities across theoretical, computational, and interdisciplinary domains.
+              <p className="text-sm text-gray-400 font-light leading-relaxed max-w-xl">
+                An independent research initiative exploring the foundations, architectures and
+                mathematical principles of Artificial Cognitive Intelligence—spanning cognition,
+                objective ontology, reasoning, adaptive learning, and safety.
               </p>
             </div>
             
@@ -77,7 +78,7 @@ export function EditorialHero() {
             <div className="relative w-full max-w-[300px] xl:max-w-[400px] 2xl:max-w-[500px] aspect-square">
               <Image
                 src="/assets/logo/logo.png"
-                alt="OpenThought"
+                alt="ACI Labs"
                 fill
                 className="object-contain"
                 priority

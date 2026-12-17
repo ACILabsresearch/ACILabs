@@ -3,12 +3,12 @@ import { test, expect } from '@playwright/test'
 test.describe('Homepage', () => {
   test('should load successfully', async ({ page }) => {
     await page.goto('/')
-    await expect(page).toHaveTitle(/Open Thought Research/)
+    await expect(page).toHaveTitle(/ACI Labs/)
   })
 
   test('should display hero section', async ({ page }) => {
     await page.goto('/')
-    const hero = page.locator('h1', { hasText: 'Open Thought' })
+    const hero = page.locator('h1', { hasText: 'ACI' })
     await expect(hero).toBeVisible()
   })
 
@@ -37,7 +37,7 @@ test.describe('Homepage', () => {
     
     const footer = page.locator('footer')
     await expect(footer).toBeVisible()
-    await expect(footer.locator('a[href="/privacy"]')).toBeVisible()
+    await expect(footer.locator('a[href="/ontology"]')).toBeVisible()
   })
 
   test('should be responsive', async ({ page }) => {

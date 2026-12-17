@@ -10,7 +10,7 @@ export function FoundationsOfResearch() {
         <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-gray-400 uppercase">
           <span>Foundations of Research</span>
           <span>/</span>
-          <span>OpenThought</span>
+          <span>ACI Labs</span>
         </div>
 
         {/* Hero Title & Lead Inquiry */}
@@ -20,10 +20,12 @@ export function FoundationsOfResearch() {
           </h2>
 
           <p className="text-base md:text-lg text-gray-400 font-light leading-relaxed max-w-4xl pt-2">
-            &ldquo;OpenThought investigates ideas at their foundations. We question assumptions,
-            explore unfamiliar connections, develop conceptual frameworks, and pursue deeper understanding
-            through theoretical inquiry, mathematical reasoning, computational investigation, and
-            interdisciplinary research.&rdquo;
+            &ldquo;ACI Labs (Artificial Cognitive Intelligence Laboratory) is an independent research
+            initiative exploring the foundations, architectures and mathematical principles of
+            Artificial Cognitive Intelligence. Its research investigates how intelligence emerges
+            through cognition, objectives, reasoning, adaptive systems and computational structures,
+            with an emphasis on developing more interpretable, responsible and cognitively informed
+            approaches to artificial intelligence.&rdquo;
           </p>
         </div>
 

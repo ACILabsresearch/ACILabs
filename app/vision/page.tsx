@@ -3,16 +3,16 @@ import { Navigation } from '@/components/layout/navigation'
 import { Footer } from '@/components/layout/footer'
 
 export const metadata: Metadata = {
-  title: 'Vision — OpenThought',
+  title: 'Vision — ACI Labs',
   description:
-    'OpenThought vision across AI Philosophy, Ontology, Cognitive Science, and Behavioral Reinforcement Learning.',
+    'ACI Labs (Artificial Cognitive Intelligence Laboratory) vision across Artificial Cognitive Intelligence, AI Philosophy, Ontology, Cognitive Science, and Behavioral Reinforcement Learning.',
 }
 
 const visionPillars = [
   {
-    title: 'AI Philosophy',
+    title: 'AI Philosophy, Research & Art',
     description:
-      'Examining epistemology, intentionality, and what distinguishes structured understanding and grounded meaning from surface pattern matching.',
+      'Exploring the intersection of philosophical inquiry, foundational research, and artistic expression—examining epistemology, intentionality, aesthetic representation, and how human creativity informs Artificial Cognitive Intelligence.',
   },
   {
     title: 'Ontology',
@@ -62,9 +62,10 @@ export default function VisionPage() {
               </div>
               <div className="lg:col-span-8 space-y-12">
                 <p className="text-2xl md:text-3xl font-light leading-relaxed text-gray-300">
-                  OpenThought envisions a rigorous synthesis of AI Philosophy, Ontology, Cognitive
-                  Science, and Behavioral Reinforcement Learning—where cognitive intelligence is
-                  understood at its foundations rather than merely scaled.
+                  ACI Labs (Artificial Cognitive Intelligence Laboratory) envisions a rigorous
+                  synthesis of Artificial Cognitive Intelligence, AI Philosophy, Ontology, Cognitive
+                  Science, and Behavioral Reinforcement Learning—where intelligence is understood at
+                  its foundations rather than merely scaled.
                 </p>
                 <p className="text-lg font-light leading-relaxed text-gray-400">
                   By connecting philosophical inquiry, ontological structure, cognitive architectures,

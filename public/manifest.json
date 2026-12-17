@@ -1,7 +1,7 @@
 {
-  "name": "OpenThought",
-  "short_name": "OpenThought",
-  "description": "Foundation of Thoughts to Frontiers of Intelligence.",
+  "name": "ACI Labs — Artificial Cognitive Intelligence Laboratory",
+  "short_name": "ACI Labs",
+  "description": "Independent research initiative exploring the foundations, architectures and mathematical principles of Artificial Cognitive Intelligence.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",

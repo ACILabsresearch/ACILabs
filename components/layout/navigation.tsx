@@ -41,14 +41,14 @@ export function Navigation() {
           <div className="relative w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8">
             <Image
               src="/assets/logo/logo.png"
-              alt="OpenThought"
+              alt="ACI Labs"
               fill
               className="object-contain transition-opacity group-hover:opacity-80"
               sizes="(max-width: 640px) 24px, (max-width: 768px) 28px, 32px"
             />
           </div>
           <span className="text-sm md:text-base font-light tracking-wider text-white group-hover:opacity-80 transition-opacity">
-            OpenThought
+            ACI Labs
           </span>
         </Link>
 

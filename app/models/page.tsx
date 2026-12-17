@@ -6,9 +6,9 @@ import { ArrowUpRight } from 'lucide-react'
 import { RealtimeProjects, Project } from '@/components/sections/realtime-projects'
 
 export const metadata: Metadata = {
-  title: 'Models — OpenThought',
+  title: 'Models — ACI Labs',
   description:
-    'Research models and experimental investigations at OpenThought, including MathTok, FLYBRAIN-X, COG-Bench, Mathematics of Ethics, and Transformer TEM.',
+    'Research models and experimental investigations at ACI Labs (Artificial Cognitive Intelligence Laboratory), including MathTok, FLYBRAIN-X, COG-Bench, Mathematics of Ethics, and Transformer TEM.',
 }
 
 const initialProjects: Project[] = [
@@ -143,16 +143,17 @@ export default function ModelsPage() {
         <section className="py-28 px-8 md:px-16 lg:px-24 border-b border-gray-900">
           <div className="max-w-[1800px] mx-auto space-y-8">
             <div className="text-xs font-mono tracking-widest text-gray-400 uppercase">
-              OpenThought · Research Architecture
+              ACI Labs · Research Architecture
             </div>
             <h1 className="text-[3.5rem] md:text-[5.5rem] lg:text-[7rem] leading-[0.94] font-light tracking-tight max-w-5xl">
               Investigating the Foundations of Intelligence
             </h1>
             <p className="text-lg md:text-2xl text-gray-300 max-w-4xl font-light leading-relaxed">
-              OpenThought investigates the fundamental principles of learning, understanding,
-              cognition, and adaptive behaviour. Our work connects philosophical inquiry, cognitive
-              intelligence, mathematical foundations, and computational experimentation to develop a
-              deeper understanding of intelligent systems.
+              ACI Labs (Artificial Cognitive Intelligence Laboratory) investigates the fundamental
+              principles of learning, understanding, cognition, and adaptive behaviour. Our work
+              connects philosophical inquiry, Artificial Cognitive Intelligence, mathematical
+              foundations, and computational experimentation to develop a deeper understanding of
+              intelligent systems.
             </p>
           </div>
         </section>
