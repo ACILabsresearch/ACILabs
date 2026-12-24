@@ -41,5 +41,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.8,
     },
+    {
+      url: `${baseUrl}/connect`,
+      lastModified: currentDate,
+      changeFrequency: 'yearly',
+      priority: 0.7,
+    },
   ]
 }

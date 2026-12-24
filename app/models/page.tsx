@@ -8,7 +8,7 @@ import { RealtimeProjects, Project } from '@/components/sections/realtime-projec
 export const metadata: Metadata = {
   title: 'Models — ACI Labs',
   description:
-    'Research models and experimental investigations at ACI Labs (Artificial Cognitive Intelligence Laboratory), including MathTok, FLYBRAIN-X, COG-Bench, Mathematics of Ethics, and Transformer TEM.',
+    'Research models and experimental investigations at ACI Labs (Artificial Cognitive Intelligence Laboratory), including MathTok, FLYBRAIN-X, COG-Bench, Mathematics of Ethics, BUI, and BBPPO.',
 }
 
 const initialProjects: Project[] = [
@@ -110,27 +110,50 @@ const initialProjects: Project[] = [
       'Resolving incommensurable ethical dilemmas across resource-bounded multi-agent environments with non-stationary dynamics.',
   },
   {
-    id: 'transformer-tem',
+    id: 'bui',
     number: '05',
-    category: 'Future Perspectives',
-    status: 'Future Perspective',
-    title: 'Transformer TEM',
+    category: 'Active Experiments',
+    status: 'Active Investigation',
+    title: 'BUI: AI Models of User Behavior — Balancing Prediction and Stability in Adaptive Interfaces',
     description:
-      'Investigating temporal event modeling, topological state memory, and recurrent relational inductive biases within transformer architectures for long-horizon structured reasoning.',
+      'Investigating AI models of user behavior in adaptive interfaces—examining the trade-off between predictive personalization and structural interface stability so systems remain predictable, interpretable, and aligned with human cognitive expectations.',
     focus: [
-      'Temporal Event Modeling (TEM)',
-      'Topological State Memory & Recurrence',
-      'Long-Horizon Relational Abstractions',
-      'Structured Latent Transition Dynamics',
+      'Adaptive Interface Stability',
+      'User Behavior Prediction Modeling',
+      'Prediction–Stability Trade-offs',
+      'Human-AI Interaction & Cognitive Ergonomics',
     ],
     research_question:
-      'How can transformer attention mechanisms incorporate persistent topological and temporal state dynamics to maintain coherent reasoning across extended horizons?',
+      'How can adaptive interfaces model and predict user behavior while preserving structural stability and cognitive predictability across evolving interactions?',
     conceptual_motivation:
-      'Standard transformers exhibit attention dilution and state drift over extended sequences; integrating structured temporal-relational memory inductive biases provides stable causal grounding.',
+      'Overly reactive adaptive interfaces can destabilize user mental models and erode trust, whereas static interfaces fail to accommodate changing user workflows and intent.',
     methodological_direction:
-      'Synthesizing transformer self-attention with temporal-state transition operators and continuous latent memory manifolds.',
+      'Formulating behavioral user models that jointly optimize predictive accuracy and interface layout/action stability under bounded adaptation constraints.',
     open_problems:
-      'Maintaining linear computational complexity during continuous temporal update steps across open-ended context sequences.',
+      'Quantifying cognitive disruption caused by interface drift and calibrating adaptation rates across diverse user interaction regimes.',
+  },
+  {
+    id: 'bbppo',
+    number: '06',
+    category: 'Proposed Frameworks',
+    status: 'Proposed Framework',
+    title: 'BBPPO (Being and Becoming): An Ontological Framework for Reinforcement Learning',
+    description:
+      'Translating classical ontological concepts into measurable RL quantities to enable formal analysis of agent identity across non-stationary environments—balancing Being (Stable Identity / Parmenidean persistence) and Becoming (Adaptive Capacity / Heraclitean flux) in policy space.',
+    focus: [
+      'Being — Stable Identity & Policy Continuity',
+      'Becoming — Adaptive Capacity & Directed Transformation',
+      'Philosophical Grounding in Policy Space',
+      'Computable RL Evaluation Metrics',
+    ],
+    research_question:
+      'How can an agent’s invariant identity (Being) and capacity for policy evolution (Becoming) be operationalized as measurable quantities in non-stationary reinforcement learning?',
+    conceptual_motivation:
+      'Standard RL evaluation focuses primarily on cumulative return, overlooking how an agent preserves structural continuity through environmental perturbations while reorganizing its policy when conditions change.',
+    methodological_direction:
+      'Mapping Parmenidean persistence (Being) and Heraclitean flux (Becoming) onto policy-space metrics that augment standard RL evaluation protocols.',
+    open_problems:
+      'Balancing invariant representation retention with rapid policy adaptation under severe non-stationary distribution shifts.',
   },
 ]
 

@@ -26,17 +26,14 @@ interface RealtimeProjectsProps {
 }
 
 export function normalizeCategory(category?: string, id?: string): string {
-  if (id === 'mathtok' || id === 'mathtoken' || id === 'flybrain-x') {
+  if (id === 'mathtok' || id === 'mathtoken' || id === 'flybrain-x' || id === 'bui') {
     return 'Active Experiments'
   }
   if (id === 'cog-bench') {
     return 'Completed Experiments'
   }
-  if (id === 'math-ethics') {
+  if (id === 'math-ethics' || id === 'bbppo') {
     return 'Proposed Frameworks'
-  }
-  if (id === 'transformer-tem') {
-    return 'Future Perspectives'
   }
   if (category) {
     const lower = category.toLowerCase()

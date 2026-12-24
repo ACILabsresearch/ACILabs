@@ -157,12 +157,20 @@ export default function ResearchPage() {
             <h2 className="text-3xl md:text-4xl font-light tracking-tight mb-8">
               Interested in Collaboration?
             </h2>
-            <Link
-              href="https://github.com/openthoughtresearchofficial"
-              className="inline-block text-sm font-light tracking-wider text-gray-400 hover:text-white transition-colors border-b border-gray-800 hover:border-white"
-            >
-              View on GitHub →
-            </Link>
+            <div className="flex flex-wrap items-center justify-center gap-8">
+              <Link
+                href="https://github.com/openthoughtresearchofficial"
+                className="inline-block text-sm font-light tracking-wider text-gray-400 hover:text-white transition-colors border-b border-gray-800 hover:border-white"
+              >
+                View on GitHub →
+              </Link>
+              <Link
+                href="/connect"
+                className="inline-block text-sm font-light tracking-wider text-gray-400 hover:text-white transition-colors border-b border-gray-800 hover:border-white"
+              >
+                Learn More →
+              </Link>
+            </div>
           </div>
         </section>
       </main>
