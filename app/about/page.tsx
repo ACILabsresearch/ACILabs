@@ -29,9 +29,14 @@ export default function AboutPage() {
                   </div>
                 </div>
                 <div className="lg:col-span-9 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-                  <div className="text-2xl md:text-3xl font-light tracking-tight text-white">
+                  <a
+                    href="https://surweeshsp.github.io"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-2xl md:text-3xl font-light tracking-tight text-white hover:text-gray-300 transition-colors border-b border-transparent hover:border-gray-600 pb-0.5 w-fit"
+                  >
                     SURWEESH SP
-                  </div>
+                  </a>
                   <div className="flex flex-wrap items-center gap-3">
                     <a
                       href="https://www.linkedin.com/in/surweesh-sprabakaran-212257287/"
