@@ -1,8 +1,6 @@
 import { Metadata } from 'next'
 import { Navigation } from '@/components/layout/navigation'
 import { Footer } from '@/components/layout/footer'
-import Link from 'next/link'
-import { ArrowUpRight } from 'lucide-react'
 import { RealtimeProjects, Project } from '@/components/sections/realtime-projects'
 
 export const metadata: Metadata = {
@@ -199,36 +197,6 @@ export default function ModelsPage() {
           </div>
 
           <RealtimeProjects initialProjects={initialProjects} />
-        </section>
-
-        {/* Ontology & Leadership Cross-Links */}
-        <section className="py-24 px-8 md:px-16 lg:px-24 border-t border-gray-900">
-          <div className="max-w-[1800px] mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
-            <div className="space-y-2">
-              <div className="text-xs font-mono tracking-widest text-gray-400 uppercase">
-                Foundations &amp; Leadership
-              </div>
-              <p className="text-sm md:text-base text-gray-400 font-light">
-                Explore the three foundational pillars under Ontology or connect with Research Lead SURWEESH SP on About.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-4">
-              <Link
-                href="/ontology"
-                className="inline-flex items-center gap-2 px-5 py-2.5 border border-gray-800 text-xs font-mono text-gray-300 hover:text-white hover:border-white transition-colors"
-              >
-                <span>Explore Ontology</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
-              <Link
-                href="/about"
-                className="inline-flex items-center gap-2 px-5 py-2.5 border border-gray-800 text-xs font-mono text-gray-300 hover:text-white hover:border-white transition-colors"
-              >
-                <span>About &amp; Leadership</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
-            </div>
-          </div>
         </section>
       </main>
       <Footer />
