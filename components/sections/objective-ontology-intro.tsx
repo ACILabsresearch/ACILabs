@@ -75,6 +75,26 @@ export function FoundationsOfResearch() {
             </div>
           </div>
         </div>
+
+        {/* Founding Research Group Callout */}
+        <div className="p-8 md:p-10 border border-gray-800 bg-gray-950/60 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
+          <div className="space-y-3 max-w-3xl">
+            <span className="text-xs uppercase tracking-wider text-gray-400 font-mono block">
+              Open Call · Founding Group
+            </span>
+            <p className="text-base md:text-lg text-gray-200 font-light leading-relaxed">
+              ACI Labs is opening a small founding group for open AI research. We&apos;re starting
+              with a focused project on how open-weight AI models&apos; behavior changes under
+              different prompt framing.
+            </p>
+          </div>
+          <Link
+            href="/connect"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-white text-xs font-mono uppercase tracking-wider text-white hover:bg-white hover:text-black transition-colors shrink-0"
+          >
+            Join / Connect →
+          </Link>
+        </div>
       </div>
     </section>
   )

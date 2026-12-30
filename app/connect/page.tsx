@@ -23,9 +23,14 @@ export default function ConnectPage() {
             <h1 className="text-[3.5rem] md:text-[5.5rem] lg:text-[7rem] leading-[0.92] font-light tracking-tight">
               Connect
             </h1>
-            <p className="text-lg md:text-xl text-gray-300 max-w-3xl font-light leading-relaxed">
-              Interested in joining our research or ideating new questions? Walk through this
-              brief conversational intake to share your profile.
+            <p className="text-lg md:text-xl text-gray-200 max-w-3xl font-light leading-relaxed">
+              ACI Labs is opening a small founding group for open AI research. We&apos;re starting
+              with a focused project on how open-weight AI models&apos; behavior changes under
+              different prompt framing.
+            </p>
+            <p className="text-sm md:text-base text-gray-400 max-w-3xl font-light leading-relaxed">
+              You don&apos;t need prior publications to contribute: we need help with literature
+              review, experiment design, evaluation, coding, and clear documentation.
             </p>
           </div>
         </section>

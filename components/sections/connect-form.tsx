@@ -46,12 +46,13 @@ const FOLLOWUP_CONFIG: Record<
 > = {
   'Join Research': {
     prompt:
-      'What mode of inquiry draws you most to ACI Labs—theoretical framing, mathematical formalization, or experimental implementation?',
+      'How would you like to contribute to the founding group (no prior publications needed)?',
     options: [
-      'Theoretical Framing',
-      'Mathematical Formalization',
-      'Experimental Implementation',
-      'Interdisciplinary Synthesis',
+      'Literature Review',
+      'Experiment Design',
+      'Evaluation',
+      'Coding',
+      'Clear Documentation',
     ],
   },
   'Ideate & Explore': {
