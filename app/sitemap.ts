@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://openthought.research'
+  const baseUrl = 'https://acilabs-research.vercel.app'
   const currentDate = new Date()
 
   return [

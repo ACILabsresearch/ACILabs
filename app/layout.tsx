@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://openthought.research',
+    url: 'https://acilabs-research.vercel.app',
     siteName: 'ACI Labs',
     title: 'ACI Labs — Artificial Cognitive Intelligence Laboratory',
     description:
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     images: ['/og-image.png'],
   },
   manifest: '/manifest.json',
-  metadataBase: new URL('https://openthought.research'),
+  metadataBase: new URL('https://acilabs-research.vercel.app'),
   robots: {
     index: true,
     follow: true,
@@ -77,9 +77,32 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        name: 'ACI Labs',
+        alternateName: 'Artificial Cognitive Intelligence Laboratory',
+        url: 'https://acilabs-research.vercel.app',
+      },
+      {
+        '@type': 'ResearchOrganization',
+        name: 'ACI Labs',
+        alternateName: 'Artificial Cognitive Intelligence Laboratory',
+        url: 'https://acilabs-research.vercel.app',
+        sameAs: ['https://github.com/ACILabsresearch'],
+      },
+    ],
+  }
+
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${inter.variable} ${mono.variable} font-sans antialiased`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
